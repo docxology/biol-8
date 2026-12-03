@@ -1,8 +1,13 @@
 # BIOL-8 documentation
 
 The materials cover the Spring 2026 Human Biology offering at College of the
-Redwoods. Start with the [syllabus](../course/BIOL-8_Spring-2026_Syllabus.md)
-and [schedule](../course/Schedule.md).
+Redwoods. Use the syllabus for course information and the schedule for the
+teaching order.
+
+| Course document | Markdown | PDF | Word |
+| --- | --- | --- | --- |
+| Syllabus | [Markdown](../course/BIOL-8_Spring-2026_Syllabus.md) | [PDF](../course/BIOL-8_Spring-2026_Syllabus.pdf) | [DOCX](../course/BIOL-8_Spring-2026_Syllabus.docx) |
+| Schedule | [Markdown](../course/Schedule.md) | [PDF](../course/Schedule.pdf) | [DOCX](../course/Schedule.docx) |
 
 ## Find and reuse the materials
 
@@ -28,4 +33,4 @@ filenames still resolve. The flat directory can then be refreshed from its
 source counterparts. License terms and attribution travel with reused materials.
 [License](../LICENSE) · [Citation](../CITATION.cff)
 
-[Maintenance records](roadmap.md) · [General Biology course](https://github.com/docxology/biol-1)
+[Maintenance records](roadmap.md) · [Archive](archive/README.md) · [General Biology course](https://github.com/docxology/biol-1)
