@@ -26,6 +26,7 @@ Use the descriptive filenames within each directory to locate a module.
 Consult the schedule for the teaching order. Keep answer keys separate when
 exporting a student packet. The [resource manuscript](manuscript/README.md)
 records the measured file coverage and distribution integrity.
+See the [inventory interface](api/README.md) for the report and figure contracts.
 
 When adapting an item, prepare its available delivery formats from the same
 edited text. Keep the original module identifier and verify that matching
