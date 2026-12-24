@@ -14,7 +14,7 @@ teaching order.
 | Directory | Contents |
 | --- | --- |
 | [Course](../course/) | Syllabus and schedule in Markdown, PDF, and DOCX |
-| [Slides](../slides/) | Lecture PDFs |
+| [Slides](../slides/) | Publisher-licensed lecture decks (not redistributed; see [note](../slides/README.md)) |
 | [Labs](../labs/) | Handouts in Markdown and PDF |
 | [Homework](../homework/) | Questions in Markdown, PDF, and DOCX |
 | [Practice tests](../practice_tests/) | Practice exams and answer keys in Markdown and PDF |
@@ -32,6 +32,8 @@ When adapting an item, prepare its available delivery formats from the same
 edited text. Keep the original module identifier and verify that matching
 filenames still resolve. The flat directory can then be refreshed from its
 source counterparts. License terms and attribution travel with reused materials.
+Repository-original materials are CC BY-NC 4.0; third-party publisher content is
+excluded (see the [lecture slides note](../slides/README.md)).
 [License](../LICENSE) · [Citation](../CITATION.cff)
 
 [Maintenance records](roadmap.md) · [Archive](archive/README.md) · [General Biology course](https://github.com/docxology/biol-1)

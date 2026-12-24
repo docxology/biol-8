@@ -26,3 +26,9 @@ The command creates the output directories and replaces these three files.
 Git blob equality establishes byte identity within the inspected tree.
 The [course documentation](../README.md) describes delivery-format review
 separately.
+
+## Delivery-format content check
+
+Run `python docs/check_delivery_formats.py` from the repository root to verify
+that each delivered PDF and DOCX contains the text of its Markdown source and
+that `ALL_FILES/` holds an identical copy.
