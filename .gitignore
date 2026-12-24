@@ -1,0 +1,6 @@
+# Generated inventory reports and figures (docs/reproduce_inventory.py)
+output/
+
+# Python bytecode
+__pycache__/
+*.pyc

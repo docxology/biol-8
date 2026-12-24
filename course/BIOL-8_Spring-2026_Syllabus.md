@@ -54,15 +54,17 @@ This course is organized into modules, each focusing on specific biological conc
 - **Module 04**: Cellular Function
 - **Module 05**: Membranes
 - **Module 06**: Metabolism
-- **Module 07**: Mitosis
-- **Module 08**: Meiosis
-- **Module 09**: Inheritance
-- **Module 10**: Tissues
+- **Module 07**: Genetics
+- **Module 08**: Cell Division
+- **Module 09**: Tissues
+- **Module 10**: Inheritance
 - **Module 11**: Skeletal System
 - **Module 12**: Muscular System
-- **Module 13**: Pathogens
-- **Module 14**: Cardiovascular System
-- **Module 15**: Respiratory System
+- **Module 13**: Nervous System
+- **Module 14**: Microbiology
+- **Module 15**: Cardiopulmonary
+- **Module 16**: Ecology
+- **Module 17**: Evolution
 
 Each module contains:
 

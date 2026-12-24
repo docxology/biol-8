@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-24
+
+- Updated the Spring 2026 syllabus module list to the 17-module sequence used by
+  the schedule and homework, and regenerated its PDF and DOCX deliveries.
+- Rebuilt `practice_tests/practice-test-02_key.md` for the 32-question Modules
+  5-6 practice test and regenerated its PDF.
+- Extended [docs/check_delivery_formats.py](docs/check_delivery_formats.py) to
+  compare delivered text against sources in both directions, including numeric
+  values, with a regression test suite in `tests/`.
+- Added a `.gitignore` rule for generated `output/` files and aligned the
+  inventory documentation.
+- Corrected the `ALL_FILES/` and `practice_tests/` maintenance guides to match
+  the current repository layout and verification scripts.
+
 ## 2026-12-23
 
 - Resolved B8-001 by removing the obsolete README file-count backlog entry. The
