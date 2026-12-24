@@ -11,7 +11,7 @@ import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).resolve().parents[1]
 CATEGORIES = {
-    "course": "Course guides", "slides": "Lecture slides", "labs": "Lab handouts",
+    "course": "Course guides", "labs": "Lab handouts",
     "homework": "Homework", "practice_tests": "Practice exams and keys",
     "module_keys": "Module keys", "dashboards": "Review dashboards",
 }
@@ -50,7 +50,7 @@ def main() -> None:
         raise ValueError("Homework does not cover the recorded module identifiers.")
     lab_count = sum(name.startswith("lab-") and name.endswith(".md") for name in source)
     practice_count = sum(bool(re.fullmatch(r"practice-test-\d+\.md", name)) for name in source)
-    if (lab_count, practice_count, counts["slides"], counts["dashboards"], flat_matches) != (19, 12, 15, 19, 228):
+    if (lab_count, practice_count, counts["dashboards"], flat_matches) != (19, 12, 19, 213):
         raise ValueError("The committed teaching inventory differs from the reported counts.")
 
     data = ROOT / "output" / "data"
@@ -77,7 +77,7 @@ def main() -> None:
         "generated_by": "python -m docs.reproduce_inventory",
     }]}
     (figures / "figure_registry.json").write_text(json.dumps(registry, indent=2) + "\n")
-    print("Verified 228 distribution files and all 17 homework modules.")
+    print("Verified 213 distribution files and all 17 homework modules.")
 
 
 if __name__ == "__main__":

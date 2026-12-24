@@ -20,8 +20,8 @@ Each class will consist of different proportions of lecture, discussion, and han
 | 10 | 3/24 - 3/26 | Module 13: Nervous System & Lab 13: Nervous System | Module 14: Microbiology & Lab 14: Microbiology | |
 | 11 | 3/31 - 4/2 | No Class | Module 15: Cardiopulmonary & Lab 15: Cardiopulmonary | Holiday (March 31) |
 | 12 | 4/7 - 4/9 | Office Hours and Review | Office Hours and Review | |
-| 13 | 4/14 - 4/16 | Exam 03 Review | **Exam 03** | Exam covers Modules 11-15 |
-| 14 | 4/21 - 4/23 | Module 16: Ecology & Lab 16: Ecology | Module 17: Evolution & Lab 17: Evolution | |
+| 13 | 4/14 - 4/16 | Lab 16: Exam 03 Review | **Exam 03** | Exam covers Modules 11-15 |
+| 14 | 4/21 - 4/23 | Module 16: Ecology & Lab 17: Ecology | Module 17: Evolution & Lab 18: Evolution | |
 | 15 | 4/28 - 4/30 | Review & Extra Credit | Review & Extra Credit | Extra credit presentations |
 | Finals | 5/5 - 5/7 | Study and Review session | Make up labs | Last class meetings; comprehensive final on 5/12 |
 | Final exam | 5/12 | **Final Exam** | — | Comprehensive |
