@@ -1,6 +1,6 @@
 # BIOL-8 Practice Test 02 — Answer Key
 
-## Modules 5-7: Membranes, Metabolism, & Genetics
+## Modules 5-6: Membranes & Metabolism
 
 ---
 
@@ -8,51 +8,26 @@
 
 | Q | Answer | Explanation |
 |:---:|:------:|-------------|
-| 1 | B | Proteins float within a flexible phospholipid bilayer — the "fluid mosaic" |
+| 1 | B | Proteins float and move within a flexible phospholipid bilayer — the "fluid mosaic" |
 | 2 | C | Hydrophobic tails face inward, away from water, toward each other |
 | 3 | B | Cholesterol buffers membrane fluidity — prevents too rigid in cold or too fluid in heat |
 | 4 | B | Integral (transmembrane) proteins span the entire bilayer from one side to the other |
-| 5 | B | Glycoproteins serve as identification markers for cell recognition and signaling |
-| 6 | C | Selectively permeable = allows some substances through but not others based on size, charge, polarity |
-| 7 | B | Simple diffusion moves molecules down their gradient, no energy, no proteins needed |
-| 8 | C | Facilitated diffusion is passive but uses channel or carrier proteins to assist transport |
-| 9 | B | Osmosis = water movement across a selectively permeable membrane toward higher solute concentration |
-| 10 | C | Hypotonic = less solute outside → water enters the cell → swelling → possible lysis |
-| 11 | B | Hypertonic = more solute outside → water leaves → plasma membrane pulls from cell wall (plasmolysis) |
-| 12 | C | Na⁺/K⁺ pump uses ATP to move ions against their concentration gradient = active transport |
-| 13 | C | Phagocytosis = "cell eating" — the membrane wraps around and engulfs large solid particles |
-| 14 | B | Pure water is hypotonic to blood cells; water would rush in by osmosis, causing cells to lyse |
-| 15 | C | Aquaporins are specialized channel proteins for rapid water transport across membranes |
-| 16 | B | Catabolism = breaking down complex molecules, releasing energy (e.g., glucose → CO₂ + ATP) |
-| 17 | B | Anabolism = building complex molecules from simple ones, requiring energy input |
-| 18 | C | ATP (adenosine triphosphate) is the cell's energy currency |
-| 19 | C | Energy is stored in the phosphoanhydride bonds between the phosphate groups |
-| 20 | B | Enzymes lower activation energy, allowing reactions to proceed faster at body temperature |
-| 21 | B | Induced fit = the active site adjusts its shape slightly to bind the substrate more tightly |
-| 22 | B | Competitive inhibitors mimic the substrate and bind directly to the active site, blocking it |
-| 23 | B | Noncompetitive inhibitors bind elsewhere on the enzyme, distorting the active site shape |
-| 24 | B | Feedback inhibition = the end product shuts down an earlier enzyme in its own production pathway |
-| 25 | B | Glucose + 6O₂ → 6CO₂ + 6H₂O + ATP (the overall equation for cellular respiration) |
-| 26 | C | Glycolysis occurs in the cytoplasm (does not require mitochondria) |
-| 27 | B | The citric acid cycle occurs in the mitochondrial matrix |
-| 28 | B | The ETC is embedded in the inner mitochondrial membrane (cristae) |
-| 29 | C | Fermentation produces ATP without oxygen (anaerobic pathway) |
-| 30 | D | Aerobic respiration yields approximately 36-38 ATP per glucose molecule |
-| 31 | C | Adenine pairs with Thymine in DNA (A-T) |
-| 32 | C | Replication makes an exact copy of DNA |
-| 33 | B | DNA Polymerase adds nucleotides during replication |
-| 34 | A | Transcription occurs in the nucleus (in eukaryotes) |
-| 35 | B | Transcription produces mRNA from DNA template |
-| 36 | C | mRNA is the template read by ribosomes |
-| 37 | C | A codon is 3 nucleotides |
-| 38 | B | Translation occurs at ribosomes in the cytoplasm |
-| 39 | B | tRNA brings amino acids to the ribosome |
-| 40 | C | Silent mutations do not change the amino acid sequence |
-| 41 | D | Both DNA and RNA have phosphate groups (backbone) |
-| 42 | B | DNA → RNA → Protein |
-| 43 | B | Complementary to TAC is AUG (A pairs with U in RNA) |
-| 44 | A | Sickle cell is a point mutation (Glu -> Val) |
-| 45 | C | Signals the ribosome to stop knowing translation |
+| 5 | C | A red blood cell in a hypotonic solution gains water by osmosis, swells, and may lyse |
+| 6 | B | Simple diffusion moves molecules down their concentration gradient without energy |
+| 7 | C | The Na⁺/K⁺ pump uses ATP to move ions against their concentration gradient = active transport |
+| 8 | B | Phagocytosis = "cell eating" — the membrane wraps around and engulfs large particles |
+| 9 | B | Metabolism is the sum of all chemical reactions in an organism |
+| 10 | B | Exergonic reactions release energy, as when glucose is broken down |
+| 11 | B | Enzymes lower the activation energy required for a reaction to proceed |
+| 12 | B | The active site is the region where the substrate binds |
+| 13 | A | Energy cannot be created or destroyed, only transformed |
+| 14 | C | ATP (adenosine triphosphate) is the cell's energy currency |
+| 15 | B | Cellular respiration converts the energy in food into ATP |
+| 16 | C | Glycolysis occurs in the cytoplasm and does not require oxygen |
+| 17 | B | The citric acid cycle releases carbon dioxide as a waste product |
+| 18 | B | The electron transport chain pumps hydrogen ions (protons) across the inner membrane |
+| 19 | C | Oxygen is the final electron acceptor in aerobic respiration |
+| 20 | B | Human muscle cells perform lactic acid fermentation when oxygen is limited |
 
 ---
 
@@ -60,66 +35,49 @@
 
 | Q | Answer |
 |:---:|--------|
-| 46 | proteins |
-| 47 | passive |
-| 48 | hypertonic |
-| 49 | exocytosis |
-| 50 | pinocytosis |
-| 51 | metabolism |
-| 52 | catalysts |
-| 53 | electron transport chain |
-| 54 | lactic acid |
-| 55 | electron |
-| 56 | ribose |
-| 57 | helicase |
-| 58 | anticodon |
-| 59 | mutation |
-| 60 | nucleus |
+| 21 | osmosis |
+| 22 | hypertonic |
+| 23 | Active |
+| 24 | anabolic |
+| 25 | denatured |
+| 26 | mitochondria |
+| 27 | pyruvate (or pyruvic acid) |
+| 28 | NAD⁺ (NADH is oxidized back to NAD⁺) |
 
 ---
 
 ## Part C: Short Answer Key
 
-**61. Passive vs. Active Transport:**
+**29. Passive vs. Active Transport:**
 
-- **Passive**: No ATP, moves down gradient (e.g., Osmosis).
-- **Active**: Requires ATP, moves against gradient (e.g., Na+/K+ pump).
+- **Passive transport:** Moves substances down their concentration gradient without ATP. Example: simple diffusion or osmosis.
+- **Active transport:** Moves substances against their concentration gradient using ATP. Example: the sodium-potassium pump.
 
-**62. Tonicity:**
+---
 
-- **Isotonic**: No net movement.
-- **Hypertonic**: Water leaves (Crenation).
-- **Hypotonic**: Water enters (Lysis).
+**30. How Enzymes Work:**
 
-**63. Enzymes:**
+- Enzymes bind substrates at the **active site**.
+- The **lock-and-key** model says the substrate fits the active site precisely.
+- The **induced fit** model says the active site adjusts slightly to bind the substrate more tightly.
+- This lowers activation energy, speeding up the reaction.
 
-- Catalysts with **active site**.
-- **Induced Fit**: Changes shape to bind substrate.
-- **Denatured**: Shape lost, active site destroyed (temp/pH).
+---
 
-**64. Respiration Stages:**
+**31. Energy Flow in Cellular Respiration:**
 
-1. **Glycolysis** (Cytoplasm): Glucose -> Pyruvate + 2 ATP.
-2. **Citric Acid Cycle** (Matrix): Acetyl-CoA -> CO2 + 2 ATP + NADH/FADH2.
-3. **ETC** (Inner Membrane): NADH/FADH2 + O2 -> H2O + ~32-34 ATP.
+- Energy starts in the chemical bonds of **glucose**.
+- **Glycolysis** in the cytoplasm breaks glucose into pyruvate and yields a small amount of ATP.
+- The **citric acid cycle** and **electron transport chain** in the mitochondria release more energy.
+- The final usable form is **ATP**.
 
-**65. Fermentation vs Aerobic:**
+---
 
-- **Lactic Acid**: Produces lactic acid (muscles).
-- **Alcoholic**: Produces ethanol + CO2 (yeast).
-- Less ATP (2 vs 36) because no ETC/Oxygen to fully oxidize glucose.
+**32. Why Muscles Burn During Intense Exercise:**
 
-**66. Central Dogma:**
-
-- **DNA** (in nucleus) is transcribed into **mRNA**.
-- **mRNA** travels to cytoplasm/ribosome.
-- **Ribosome** translates mRNA into **Protein** (using tRNA).
-
-**67. Point vs Frameshift:**
-
-- **Point**: Change one base. Can be silent, missense, or nonsense.
-- **Frameshift**: Insertion/Deletion. Changes reading frame.
-- **Frameshift is worse** because it alters every amino acid downstream, usually resulting in a nonfunctional protein.
+- When oxygen is limited, muscle cells switch from aerobic respiration to **lactic acid fermentation**.
+- Glycolysis still produces ATP, and pyruvate is converted to **lactic acid**, regenerating **NAD⁺**.
+- The buildup of lactic acid contributes to the burning sensation and fatigue.
 
 ---
 

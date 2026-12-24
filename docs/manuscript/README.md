@@ -22,4 +22,8 @@ uv run --no-sync python scripts/pipeline/stage_04_validate.py --project working/
 ```
 
 Find the PDF, HTML, plot, and inventory receipt under
-`projects/working/biol-8/output/`. [Template prerequisites](https://github.com/docxology/template/blob/87704feae0a4490ef7dad9c931d268e8c30273c2/docs/RUN_GUIDE.md)
+`projects/working/biol-8/output/`. Relative to the course checkout, the
+inventory command writes `output/data/course-inventory.json`,
+`output/figures/course-inventory.png`, and
+`output/figures/figure_registry.json`; the checkout's own `output/` tree is
+ignored by Git and is not committed. [Template prerequisites](https://github.com/docxology/template/blob/87704feae0a4490ef7dad9c931d268e8c30273c2/docs/RUN_GUIDE.md)
