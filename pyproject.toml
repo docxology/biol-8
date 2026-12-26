@@ -1,0 +1,6 @@
+[project]
+name = "compliance-biol-8"
+version = "1.0.0"
+description = "College of the Redwoods | Spring 2026"
+requires-python = ">=3.11"
+dependencies = []
