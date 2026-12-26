@@ -9,4 +9,5 @@ authors:
 repository-code: "https://github.com/docxology/biol-8"
 abstract: "BIOL-8 Human Biology course materials from College of the Redwoods — labs, homework, practice tests, module keys, and progress dashboards organized per module, so instructors can fork a full semester of Human Biology teaching resources."
 version: 1.0.0
+date-released: "2026-12-24"
 license: CC-BY-NC-4.0
