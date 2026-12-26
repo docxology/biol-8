@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+## [1.0.0] - 2026-12-24
+
+Initial repository-standard compliance release and aligned package version; the dated entries below record course-resource maintenance history.
+
 ## 2026-12-24
 
 - Updated the Spring 2026 syllabus module list to the 17-module sequence used by
