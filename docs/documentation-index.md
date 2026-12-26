@@ -1,4 +1,4 @@
-# Documentation index — compliance-biol-8
+# Documentation index — biol-8
 
 | Document | Purpose |
 | --- | --- |
