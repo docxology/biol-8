@@ -2,7 +2,7 @@
 """Validate docs/manuscript sources for the docxology public-repository standard.
 
 Checks `docs/manuscript/config.yaml`, every listed section, `references.bib`,
-unresolved placeholders, and source SHA-256 digests. When
+unresolved placeholders, local Markdown links, and source SHA-256 digests. When
 `output/manuscript/render_manifest.json` exists, verifies its recorded hashes.
 Uses only the Python standard library so it can run in any repository CI.
 """
@@ -15,6 +15,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
 
 try:
     import yaml
@@ -24,6 +25,7 @@ except ImportError:  # pragma: no cover - stdlib fallback is exercised in CI
 PLACEHOLDER = re.compile(r"\{\{[^{}]+\}\}|<<[A-Z][A-Z0-9_]+>>")
 TOP_KEY = re.compile(r"^([A-Za-z_][A-Za-z0-9_-]*)\s*:(.*)$")
 BIB_ENTRY = re.compile(r"^@\w+\s*\{", re.MULTILINE)
+LOCAL_LINK = re.compile(r"!?\[[^\]\n]*\]\(([^)\n]+)\)")
 YAML_ERROR = getattr(yaml, "YAMLError", ValueError) if yaml is not None else ValueError
 
 
@@ -276,6 +278,34 @@ def validate_sources(root: Path) -> tuple[list[str], list[str], dict[str, str]]:
         "manuscript.placeholders",
         ", ".join(placeholders) or "no unresolved placeholders",
         ok=not placeholders,
+    )
+
+    broken_links: list[str] = []
+    for name in names:
+        section = base / name
+        if not section.is_file():
+            continue
+        text = section.read_text(encoding="utf-8", errors="replace")
+        for match in LOCAL_LINK.finditer(text):
+            raw = match.group(1).strip()
+            if raw.startswith("<"):
+                raw = raw[1:].split(">", 1)[0]
+            else:
+                raw = raw.split(' "', 1)[0]
+            url = urlsplit(raw)
+            if url.scheme or url.netloc or not url.path:
+                continue
+            relative = unquote(url.path)
+            target = (section.parent / relative).resolve()
+            if not target.is_file():
+                hint = ""
+                if relative.startswith("../../output/figures/"):
+                    hint = "; run `MPLBACKEND=Agg python -m docs.reproduce_inventory` before validating or rendering"
+                broken_links.append(f"{name} -> {relative}{hint}")
+    check(
+        "manuscript.links",
+        "; ".join(broken_links) or "all local links resolve",
+        ok=not broken_links,
     )
 
     bib_path = base / "references.bib"
