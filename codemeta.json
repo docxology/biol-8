@@ -1,11 +1,11 @@
 {
   "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
   "@type": "SoftwareSourceCode",
-  "name": "compliance-biol-8",
+  "name": "biol-8",
   "description": "College of the Redwoods | Spring 2026",
   "version": "1.0.0",
   "license": "https://spdx.org/licenses/Apache-2.0",
-  "codeRepository": "https://github.com/docxology/compliance-biol-8",
+  "codeRepository": "https://github.com/docxology/biol-8",
   "author": [
     {
       "@type": "Person",
