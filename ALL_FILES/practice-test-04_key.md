@@ -26,15 +26,15 @@
 
 ## Part B: Fill in the Blank
 
-1. **G1**, **S**, **G2**
-2. **Gametes** (sex cells — sperm and eggs)
-3. **Synapsis**
-4. **Haploid** (n)
-5. **Sister chromatids**; **centromere**
+18. **G1**, **S**, **G2**
+19. **Gametes** (sex cells — sperm and eggs)
+20. **Synapsis**
+21. **Haploid** (n)
+22. **Sister chromatids**; **centromere**
 
 ## Part C: Short Answer
 
-1. **Four Differences Between Mitosis and Meiosis:**
+23. **Four Differences Between Mitosis and Meiosis:**
 
     | Feature | Mitosis | Meiosis |
     |---------|---------|---------|
@@ -43,16 +43,16 @@
     | Resulting cells | 2 identical diploid cells | 4 unique haploid cells |
     | Crossing over | No | Yes (Prophase I) |
 
-2. **Stages of Mitosis:**
+24. **Stages of Mitosis:**
     - **Prophase:** Chromosomes condense and become visible. The nuclear envelope breaks down. Spindle fibers begin to form.
     - **Metaphase:** Chromosomes line up in a single row at the cell's equator (metaphase plate). Spindle fibers attach to the centromere of each chromosome.
     - **Anaphase:** Sister chromatids separate at the centromere and are pulled to opposite poles of the cell by spindle fibers.
     - **Telophase:** Chromosomes decondense. A new nuclear envelope forms around each set of chromosomes. Cytokinesis begins to divide the cytoplasm.
 
-3. **Crossing Over and Independent Assortment:**
+25. **Crossing Over and Independent Assortment:**
     - **Crossing over** happens during Prophase I of meiosis. Homologous chromosomes exchange pieces of DNA, creating new combinations of alleles on each chromosome.
     - **Independent assortment** happens during Metaphase I. Each pair of homologous chromosomes lines up randomly at the equator, so the orientation of one pair does not affect any other pair. In humans (23 pairs), this alone creates over 8 million possible gamete combinations.
     - Both crossing over and independent assortment increase genetic variation in offspring.
 
-4. **Nondisjunction:**
+26. **Nondisjunction:**
     Nondisjunction is the failure of chromosomes (or sister chromatids) to separate properly during cell division. If this happens during meiosis, the resulting gametes will have too many or too few chromosomes. For example, **Down syndrome (Trisomy 21)** occurs when chromosome 21 fails to separate, producing a gamete with two copies of chromosome 21. When that gamete is fertilized, the child has three copies of chromosome 21 (47 total chromosomes instead of 46).
