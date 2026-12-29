@@ -26,28 +26,28 @@
 
 ## Part B: Fill in the Blank
 
-1. **Deoxyribose**; **Ribose**
-2. **DNA Polymerase**
-3. **Transcription**
-4. **Start** codon
-5. **Amino acids**
+18. **Deoxyribose**; **Ribose**
+19. **DNA Polymerase**
+20. **Transcription**
+21. **Start** codon
+22. **Amino acids**
 
 ## Part C: Short Answer
 
-1. **DNA vs RNA — Three Structural Differences:**
+23. **DNA vs RNA — Three Structural Differences:**
     - DNA is double-stranded; RNA is single-stranded.
     - DNA contains deoxyribose sugar; RNA contains ribose sugar.
     - DNA uses thymine (T); RNA uses uracil (U).
 
-2. **Roles in Protein Synthesis:**
+24. **Roles in Protein Synthesis:**
     - **mRNA** (messenger RNA): Carries the genetic code from the DNA in the nucleus to the ribosome in the cytoplasm.
     - **tRNA** (transfer RNA): Reads the mRNA codons and delivers the matching amino acid to the ribosome.
     - **rRNA** (ribosomal RNA): Forms the structural and catalytic core of the ribosome, where translation takes place.
 
-3. **Sequence Conversion:**
+25. **Sequence Conversion:**
     - DNA coding strand: ATG–CCC–GAT
     - mRNA (same as coding strand, with U replacing T): **AUG–CCC–GAU**
     - Amino acids: **Met (Start) — Pro — Asp**
 
-4. **Frameshift vs Substitution:**
+26. **Frameshift vs Substitution:**
     A frameshift mutation (insertion or deletion) shifts the entire reading frame of the mRNA. Every codon after the mutation is misread, likely changing every amino acid in the protein. A substitution only affects one codon and may even be silent (no change to the amino acid). Because frameshift mutations corrupt the entire downstream message, they are usually far more damaging.

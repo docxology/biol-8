@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+- Matched the numbering in the Markdown and PDF answer keys for Practice
+  Tests 03 and 04 to questions 18–26, including the copies in `ALL_FILES/`.
+- Install Poppler in CI so PDF delivery tests run on hosted Ubuntu runners.
+- Documented how to reproduce the CI and manuscript checks locally.
+
 ## [1.0.0] - 2026-12-24
 
 Initial repository-standard compliance release and aligned package version; the dated entries below record course-resource maintenance history.
