@@ -3,8 +3,8 @@
   "@type": "SoftwareSourceCode",
   "name": "biol-8",
   "description": "College of the Redwoods | Spring 2026",
-  "version": "1.0.0",
-  "license": "https://spdx.org/licenses/Apache-2.0",
+  "version": "2026.12.30",
+  "license": "https://spdx.org/licenses/CC-BY-NC-4.0",
   "codeRepository": "https://github.com/docxology/biol-8",
   "author": [
     {
