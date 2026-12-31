@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [2026.12.30] (planned)
+
+- Use calendar versions for development. Keep the course term and the
+  [1.0.0 release record](docs/releases/v1.0.0.md) unchanged.
+- Correct the CodeMeta license to match [LICENSE](LICENSE) and the citation.
+
 - Matched the numbering in the Markdown and PDF answer keys for Practice
   Tests 03 and 04 to questions 18–26, including the copies in `ALL_FILES/`.
 - Install Poppler in CI so PDF delivery tests run on hosted Ubuntu runners.

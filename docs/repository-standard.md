@@ -10,6 +10,18 @@ implement the machine-checkable subset.
 Requirement words: **MUST** = required (checker failure if absent),
 **SHOULD** = recommended (checker warning if absent).
 
+## Applying this standard to BIOL-8
+
+BIOL-8 distributes course materials under [CC BY-NC 4.0](../LICENSE).
+This license governs the course, including its citation and CodeMeta
+records. The general software licensing default below does not apply.
+
+The [versioning guide](guides/versioning-and-releases.md) describes
+how to check the planned development version. There is no importable
+course package. While a version is planned, its changelog heading matches
+the project metadata and the most recent published heading retains its
+original version and date.
+
 ## 1. Scope
 
 - Applies to every public `docxology/*` repository, including template
